@@ -195,4 +195,6 @@ SmartInspect is an academic prototype intended to support human inspection. Its 
 
 This repository showcases the SmartInspect graduation project, highlighting its methodology, deep learning models, experimental results, system architecture, and application features.
 
-Dataset ownership remains with the original dataset providers. Project materials are credited to the SmartInspect graduation project team.
+## Acknowledgments
+
+Credit to the original dataset providers and the SmartInspect graduation project team.
