@@ -139,20 +139,6 @@ The system uses jsPDF to generate inspection reports containing:
 
 <img src="assets/sample-inspection-report.png" alt="Sample SmartInspect PDF inspection report" width="500">
 
-## My Contribution — Hams Nasser Binmahfooz
-
-My primary responsibility was the semantic segmentation component of SmartInspect. I worked on a DeepLab-based PyTorch pipeline with a pretrained ResNet50 backbone to investigate pixel-level identification of container damage.
-
-My work focused on:
-
-- Preparing and processing images and segmentation masks.
-- Implementing the DeepLab semantic segmentation training pipeline.
-- Configuring data loading, image and mask transformations, and model training.
-- Exploring pixel-level predictions across six output classes, including intact surfaces.
-- Evaluating segmentation predictions through visualizations and classification metrics.
-
-This experimental track explored more detailed damage localization beyond bounding-box detection. The final report does not provide a comparable segmentation score, so no numerical claim is made here.
-
 ## Technologies and Tools
 
 | Category | Tools |
