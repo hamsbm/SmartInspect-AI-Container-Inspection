@@ -22,15 +22,11 @@ SmartInspect was developed to help inspectors identify visible damage, standardi
 
 ## Dataset
 
-The initial dataset consisted of **24,018 images** collected from four Roboflow Universe datasets.
+The initial dataset consisted of **24,018 container images** collected and combined from multiple sources.
 
-| Dataset | Images |
-| --- | ---: |
-| [Thanh — Container Damage](https://universe.roboflow.com/thanh-fscay/container-damage-hmv17/dataset/1/images) | 11,017 |
-| [Project-5HRXK — Container Damage](https://universe.roboflow.com/project-5hrxk/container-damage-xh9l0) | 992 |
-| [Aria — Container Damage](https://universe.roboflow.com/aria-4ivto/container-damage-262ey) | 5,787 |
-| [MyTrux — Container Damage Detection](https://universe.roboflow.com/mytrux-qiv3s/container-damage-detection-evwxq/dataset/4) | 6,222 |
-| **Total** | **24,018** |
+The dataset represents diverse container conditions, damage types, lighting conditions, camera angles, and operational environments.
+
+A comprehensive data cleaning, preprocessing, and annotation standardization pipeline was applied to ensure data quality and consistency before model training.
 
 The images represent different container surfaces, viewing angles, lighting conditions, and operational environments. Bounding-box annotations were consolidated into a common YOLO-format label scheme:
 
