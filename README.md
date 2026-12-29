@@ -190,8 +190,9 @@ SmartInspect is an academic prototype intended to support human inspection. Its 
 **University:** University of Jeddah — Faculty of Computer Sciences & Engineering  
 **Degree:** Bachelor's in Data Science
 
-## Repository Scope
 
-This repository serves as a portfolio showcase of the graduation project and presents the methodology, model evaluation, system architecture, and prototype screenshots. Source code, model weights, full datasets, and the complete academic report are not included. This repository is not a runnable deployment.
+## About This Repository
+
+This repository showcases the SmartInspect graduation project, highlighting its methodology, deep learning models, experimental results, system architecture, and application features.
 
 Dataset ownership remains with the original dataset providers. Project materials are credited to the SmartInspect graduation project team.
