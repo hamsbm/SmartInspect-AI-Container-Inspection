@@ -179,8 +179,8 @@ SmartInspect is an academic prototype intended to support human inspection. Its 
 
 ## Project Team
 
-| Team Member |
-| Hams Binmahfooz |
+
+ Hams Binmahfooz |
 | Tala Qattan |
 | Ruba Alzahrani |
 | Dima Hakeem |
