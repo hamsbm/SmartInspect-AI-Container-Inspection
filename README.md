@@ -180,12 +180,11 @@ SmartInspect is an academic prototype intended to support human inspection. Its 
 ## Project Team
 
 | Team Member |
-| --- |
-| Hams Nasser Binmahfooz |
-| Tala Mohammednashat Qattan |
-| Ruba Hassan Alzahrani |
-| Dima Mashhour Hakeem |
-| Aseel Safi Basnawi |
+| Hams Binmahfooz |
+| Tala Qattan |
+| Ruba Alzahrani |
+| Dima Hakeem |
+| Aseel Basnawi |
 
 **Supervisor:** Dr. Heba Fasihuddin  
 **University:** University of Jeddah — Faculty of Computer Sciences & Engineering  
